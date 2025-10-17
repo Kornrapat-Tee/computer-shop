@@ -1,0 +1,242 @@
+[
+    {
+        "order_id": "ORD-0AA3893E",
+        "timestamp": "2025-08-05 16:14:11",
+        "customer": {
+            "name": "user",
+            "email": "user1@example.com",
+            "phone": "t6ywsr",
+            "address": "tywt"
+        },
+        "items": [
+            {
+                "id": "COM001",
+                "data": {
+                    "รหัสสินค้า": "COM001",
+                    "ชื่อรุ่น": "Gaming PC",
+                    "ราคา": 75000
+                }
+            }
+        ],
+        "total": 75000,
+        "payment_method": "บัตรเครดิต/เดบิต",
+        "status": "ยกเลิก",
+        "shipping_status": "ยกเลิก",
+        "cancel_details": {
+            "timestamp": "2025-08-05 18:40:45",
+            "cancelled_by": "user"
+        }
+    },
+    {
+        "order_id": "ORD-DD6C9C99",
+        "timestamp": "2025-08-06 01:08:02",
+        "customer": {
+            "name": "user",
+            "email": "user1@example.com",
+            "phone": "พเฟพ",
+            "address": "เพำเพ"
+        },
+        "items": [
+            {
+                "id": "COM001",
+                "data": {
+                    "รหัสสินค้า": "COM001",
+                    "ชื่อรุ่น": "Gaming PC",
+                    "ราคา": 75000
+                }
+            },
+            {
+                "id": "COM001",
+                "data": {
+                    "รหัสสินค้า": "COM001",
+                    "ชื่อรุ่น": "Gaming PC",
+                    "ราคา": 75000
+                }
+            }
+        ],
+        "total": 75000,
+        "payment_method": "บัตรเครดิต/เดบิต",
+        "payment_details": {
+            "card_number": "XXXX-XXXX-XXXX-1111",
+            "card_name": "JOHN DOE"
+        },
+        "status": "ชำระเงินแล้ว",
+        "shipping_status": "รอดำเนินการ"
+    },
+    {
+        "order_id": "ORD-597D639B",
+        "timestamp": "2025-08-06 01:29:51",
+        "customer": {
+            "name": "user",
+            "email": "user1@example.com",
+            "phone": "กอหกอ",
+            "address": "กอหอ"
+        },
+        "items": [
+            {
+                "id": "COM001",
+                "data": {
+                    "รหัสสินค้า": "COM001",
+                    "ชื่อรุ่น": "Gaming PC",
+                    "ราคา": 75000
+                }
+            }
+        ],
+        "total": 75000,
+        "payment_method": "บัตรเครดิต/เดบิต",
+        "payment_details": {
+            "card_number": "XXXX-XXXX-XXXX-1111",
+            "card_name": "JOHN DOE",
+            "amount_paid": 75000,
+            "remaining_balance": 925000
+        },
+        "status": "ชำระเงินแล้ว",
+        "shipping_status": "กำลังจัดส่ง"
+    },
+    {
+        "order_id": "ORD-ACFD0E3F",
+        "timestamp": "2025-08-06 20:22:35",
+        "customer": {
+            "name": "user",
+            "email": "user1@example.com",
+            "phone": "0891234567",
+            "address": "บ้าน"
+        },
+        "items": [
+            {
+                "id": "COM001",
+                "data": {
+                    "รหัสสินค้า": "COM001",
+                    "ชื่อรุ่น": "Gaming PC",
+                    "ราคา": 75000
+                }
+            }
+        ],
+        "total": 75000,
+        "payment_method": "บัตรเครดิต/เดบิต",
+        "payment_details": {
+            "card_number": "XXXX-XXXX-XXXX-1111",
+            "card_name": "JOHN DOE",
+            "amount_paid": 75000,
+            "remaining_balance": 925000
+        },
+        "status": "ชำระเงินแล้ว",
+        "shipping_status": "รอดำเนินการ"
+    },
+    {
+        "order_id": "ORD-EAE0667E",
+        "timestamp": "2025-08-08 23:02:33",
+        "customer": {
+            "name": "user",
+            "email": "user1@example.com",
+            "phone": "0891234567",
+            "address": "บ้าน"
+        },
+        "items": [
+            {
+                "model": "Aspire 5 A515-58P-902Q (NX.KVGST.006)",
+                "brand": "ACER",
+                "price": 24990.0,
+                "shop": "Advice",
+                "specs": "Brand: ACER\nModel: Aspire 5 A515-58P-902Q (NX.KVGST.006)\nProcessor: Intel Core i9-13900H\nChipset: Intel SoC Platform\nGraphics: Intel Graphics\nDisplay Screen: 15.6\" FHD, IPS, 45% NTSC\nMain Memory: 16GB (1x 16GB) LPDDR5 Onboard\nMax Memory: 16GB (Max)\nStorage: 512GB PCIe Gen4 NVMe M.2 SSD\nStorage Slot: 1x Slots\nWeb Camera: 720p HD webcam\nSound Technology: HD Audio\nAudio Jack: 1x Headphone/speaker jack\nSpeaker: Yes\nMicrophone: Yes\nNetwork Connection system: Wireless 802.11ax\nBluetooth: Bluetooth 5.1\nPorts: 2x USB 3.2 Gen 1, 1x HDMI 2.1\nPower Adapter: Yes\nBattery: 4-Cell\nOS and software: Windows 11 Home + Microsoft Office Home & Student 2021\nKeyboard Type: ENG/TH Keyboard\nTouchpad: Yes"
+            }
+        ],
+        "total": 24990.0,
+        "payment_method": "บัตรเครดิต/เดบิต",
+        "payment_details": {
+            "card_number": "XXXX-XXXX-XXXX-1111",
+            "card_name": "JOHN DOE",
+            "amount_paid": 24990.0,
+            "remaining_balance": 975010.0
+        },
+        "status": "ชำระเงินแล้ว",
+        "shipping_status": "กำลังจัดส่ง"
+    },
+    {
+        "order_id": "ORD-6DA40814",
+        "timestamp": "2025-08-08 23:29:34",
+        "customer": {
+            "name": "user",
+            "email": "user1@example.com",
+            "phone": "0891234567",
+            "address": "บ้าน"
+        },
+        "items": [
+            {
+                "model": "Aspire 5 A515-58P-902Q (NX.KVGST.006)",
+                "brand": "ACER",
+                "price": 24990.0,
+                "shop": "Advice",
+                "specs": "Brand: ACER\nModel: Aspire 5 A515-58P-902Q (NX.KVGST.006)\nProcessor: Intel Core i9-13900H\nChipset: Intel SoC Platform\nGraphics: Intel Graphics\nDisplay Screen: 15.6\" FHD, IPS, 45% NTSC\nMain Memory: 16GB (1x 16GB) LPDDR5 Onboard\nMax Memory: 16GB (Max)\nStorage: 512GB PCIe Gen4 NVMe M.2 SSD\nStorage Slot: 1x Slots\nWeb Camera: 720p HD webcam\nSound Technology: HD Audio\nAudio Jack: 1x Headphone/speaker jack\nSpeaker: Yes\nMicrophone: Yes\nNetwork Connection system: Wireless 802.11ax\nBluetooth: Bluetooth 5.1\nPorts: 2x USB 3.2 Gen 1, 1x HDMI 2.1\nPower Adapter: Yes\nBattery: 4-Cell\nOS and software: Windows 11 Home + Microsoft Office Home & Student 2021\nKeyboard Type: ENG/TH Keyboard\nTouchpad: Yes"
+            }
+        ],
+        "total": 24990.0,
+        "payment_method": "บัตรเครดิต/เดบิต",
+        "payment_details": {
+            "card_number": "XXXX-XXXX-XXXX-1111",
+            "card_name": "JOHN DOE",
+            "amount_paid": 24990.0,
+            "remaining_balance": 975010.0
+        },
+        "status": "ชำระเงินแล้ว",
+        "shipping_status": "กำลังจัดส่ง"
+    },
+    {
+        "order_id": "ORD-D1C7EE5E",
+        "timestamp": "2025-08-11 00:38:51",
+        "customer": {
+            "name": "Mairock123",
+            "email": "mairock.sat@gmail.com",
+            "phone": "0891234567",
+            "address": "บ้าน"
+        },
+        "items": [
+            {
+                "model": "Predator Helios Neo 16S AI PHN16S-71-976U/T002",
+                "brand": "ACER",
+                "price": 58990.0,
+                "shop": "Advice",
+                "specs": "Brand: ACER\nModel: Predator Helios Neo 16S AI PHN16S-71-976U/T002\nProcessor: Intel Core Ultra 9 275HX with Intel AI Boost\nAI Engine: Intel AI Boost\nGraphics: NVIDIA GeForce RTX 5060 (8GB GDDR7)\nDisplay Screen: 16.0\" WQXGA (2560x1600) OLED, 240Hz, 100% DCI-P3\nMain Memory: 16GB (1x 16GB) DDR5 SODIMM\nMemory Slot: 2x SO-DIMM slots\nMax Memory: 64GB\nStorage: 1TB PCIe Gen 4 NVMe M.2 SSD\nWeb Camera: 1080p HD video at 60 fps\nSound Technology: DTS® X:Ultra Audio\nAudio Jack: 3.5 mm headphone/speaker jack\nSpeaker: Yes\nMicrophone: Built-in microphone\nNetwork Connection system: 10/100/1000 LAN\nBluetooth: Bluetooth 5.4\nPorts: 1x USB-C (Thunderbolt™ 4 / USB 3.2 Gen 2 / DP), 1x USB-C (USB 3.2 Gen 2 / DP), 2x USB 3.2 Gen 2, 1x USB 3.2 Gen 1, 1x HDMI® 2.1\nPower Adapter: Yes\nBattery: 4-Cell\nOS and software: Windows 11 Home\nKeyboard Type: ENG/TH Backlit Keyboard\nBacklit: 4-Zone RGB\nTouchpad: Yes"
+            }
+        ],
+        "total": 58990.0,
+        "payment_method": "บัตรเครดิต/เดบิต",
+        "payment_details": {
+            "card_number": "XXXX-XXXX-XXXX-1111",
+            "card_name": "JOHN DOE",
+            "amount_paid": 58990.0,
+            "remaining_balance": 941010.0
+        },
+        "status": "ชำระเงินแล้ว",
+        "shipping_status": "รอดำเนินการ"
+    },
+    {
+        "order_id": "ORD-0B295D18",
+        "timestamp": "2025-08-11 01:06:01",
+        "customer": {
+            "name": "user",
+            "email": "user@example.com",
+            "phone": "0891234567",
+            "address": "บ้าน"
+        },
+        "items": [
+            {
+                "model": "Vivobook GO 15 (X1504GA-NJ322W) ",
+                "brand": "ASUS",
+                "price": 11490.0,
+                "shop": "JIB",
+                "specs": "Brand: ASUS\nModel: Vivobook GO 15 (X1504GA-NJ322W) \nProcessor: Intel Core i3-N305 (1.8GHz up to 3.8GHz, 6MB Cache)\nChipset: Intel SoC Platform\nGraphics: Intel UHD Graphics\nDisplay Screen: 15.6\" FHD, 60Hz, 250nits, Anti-glare, 45% NTSC\nMain Memory: 8GB DDR4 Onboard\nMax Memory: 8GB\nStorage: 512GB PCIe 3.0 SSD\nStorage Slot: 1x M.2 2280 PCIe 3.0x2\nWeb Camera: 720p HD + Privacy Shutter\nSound Technology: HD Audio\nAudio Jack: 1x 3.5mm Combo\nSpeaker: Built-in speaker\nMicrophone: Built-in array mic\nNetwork Connection system: 802.11ac\nBluetooth: 5.1\nPorts: USB 2.0, USB 3.2 Gen 1 Type-A, USB-C, HDMI 1.4\nPower Adapter: ø4.5, 45W, 19V DC, 2.37A\nBattery: 42WHrs, 3-cell Li-ion\nOS and software: Windows 11 Home\nMaterial: Plastic, Plastic, Plastic\nKeyboard Type: ENG/TH Chiclet\nTouchpad: Yes"
+            }
+        ],
+        "total": 11490.0,
+        "payment_method": "บัตรเครดิต/เดบิต",
+        "payment_details": {
+            "card_number": "XXXX-XXXX-XXXX-1111",
+            "card_name": "JOHN DOE",
+            "amount_paid": 11490.0,
+            "remaining_balance": 988510.0
+        },
+        "status": "ชำระเงินแล้ว",
+        "shipping_status": "รอดำเนินการ"
+    }
+]

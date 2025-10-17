@@ -1,0 +1,19 @@
+{
+    "4111111111111111": {
+        "name": "JOHN DOE",
+        "exp_month": "12",
+        "exp_year": "2025",
+        "cvv": "123",
+        "balance": 1000000,
+        "user_id": "demo_user",
+        "transactions": []
+    },
+    "5111111111111111": {
+        "name": "JANE DOE",
+        "exp_month": "06",
+        "exp_year": "2024",
+        "cvv": "456",
+        "balance": 500000,
+        "transactions": []
+    }
+}
